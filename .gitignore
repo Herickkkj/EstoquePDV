@@ -1,0 +1,24 @@
+# Chave privada de assinatura
+*.jks
+*.keystore
+android/key.properties
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+.gradle/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Windows
+Thumbs.db
+desktop.ini
